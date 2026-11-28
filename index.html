@@ -1,55 +1,80 @@
-<!DOCTYPE html>
+﻿<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>mufies@portfolio:~$</title>
-    <link rel="shortcut icon" href="img/y.png" />
-    <link rel="stylesheet" href="terminal.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css"
-        integrity="sha512-5Hs3dF2AEPkpNAR7UiOHba+lRSJNeM2ECkwxUIxC1Q/FLycGTbNapWXB4tP889k5T5Ju8fs4b1P5z/iB4nMfSQ=="
-        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Meet Mai Xuan Tri, a software engineering student and backend developer in Da Nang, Vietnam.">
+    <title>Mai Xuan Tri · Personal Page</title>
+    <link rel="icon" href="img/smallavatar.jpg">
+    <link rel="stylesheet" href="personal.css">
 </head>
-
 <body>
-    <div class="terminal-container">
-        <!-- Terminal Header -->
-        <div class="terminal-header">
-            <!-- Buttons Removed for Arch Linux Style -->
-            <div class="terminal-title">mufies@portfolio:~</div>
-        </div>
+    <a class="skip" href="#about">Skip to content</a>
+    <header class="topbar">
+        <a class="handle" href="#about">mufies<span aria-hidden="true">✦</span></a>
+        <nav aria-label="Main navigation">
+            <a href="#about">About me</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#socials">Socials</a>
+        </nav>
+    </header>
 
-        <!-- Terminal Body -->
-        <div class="terminal-body">
-            <div class="terminal-content" id="terminal-content">
-
-                <!-- Initial Welcome Message (Optional) or just empty -->
-                <div class="output" id="welcome-msg"></div>
-
-                <!-- Input Line with Cursor -->
-                <div class="command-line input-line">
-                    <div class="prompt-line-1">
-                        <span class="kali-symbol">┌──(</span>
-                        <img src="img/terminal_line_icon.png" class="prompt-icon-inline">
-                        <span class="kali-user">mufies</span>
-                        <span class="kali-symbol">㉿</span>
-                        <span class="kali-host">portfolio</span>
-                        <span class="kali-symbol">)-[</span>
-                        <span class="path">~</span>
-                        <span class="kali-symbol">]</span>
-                    </div>
-                    <div class="prompt-line-2">
-                        <span class="kali-symbol">└─$</span>
-                        <input type="text" id="cmd-input" class="cmd-input" autocomplete="off" spellcheck="false"
-                            autofocus>
-                    </div>
-                </div>
+    <main>
+        <section class="about panel" id="about" aria-labelledby="about-title">
+            <div class="intro">
+                <p class="eyebrow">About me</p>
+                <h1 id="about-title">Hi, I'm Tri<span>.</span></h1>
+                <p class="name">Mai Xuan Tri <span aria-hidden="true">·</span> Da Nang, Vietnam</p>
+                <p>I build what happens after you hit Enter.</p>
+                <p>Software engineering student at FPT University. Former intern at FPT Software.</p>
             </div>
+            <figure class="portrait">
+                <img src="img/smallavatar.jpg" width="736" height="736" alt="Illustrated anime profile avatar" fetchpriority="high">
+            </figure>
+        </section>
+
+        <div class="details">
+            <section class="panel skills" id="skills" aria-labelledby="skills-title">
+                <h2 id="skills-title">Skills</h2>
+                <dl>
+                    <div><dt><span class="skill-icon" aria-hidden="true">&lt;/&gt;</span>Languages</dt><dd>C#, Java, Go, SQL</dd></div>
+                    <div><dt><span class="skill-icon" aria-hidden="true">{ }</span>Backend</dt><dd>ASP.NET Core, Spring Boot, EF Core, REST APIs</dd></div>
+                    <div><dt><span class="skill-icon" aria-hidden="true">▤</span>Databases</dt><dd>PostgreSQL, Microsoft SQL Server</dd></div>
+                    <div><dt><span class="skill-icon" aria-hidden="true">☁</span>Infrastructure</dt><dd>Docker, GitHub Actions, AWS, Nginx</dd></div>
+                </dl>
+            </section>
+
+            <section class="panel socials" id="socials" aria-labelledby="socials-title">
+                <h2 id="socials-title">Socials</h2>
+                <ul>
+                    <li><a href="https://github.com/mufies"><strong>GitHub</strong><span>@mufies</span></a></li>
+                    <li><a href="https://www.linkedin.com/in/trimai05/"><strong>LinkedIn</strong><span>Mai Xuan Tri</span></a></li>
+                    <li><a href="https://www.instagram.com/trimai._05/"><strong>Instagram</strong><span>@trimai._05</span></a></li>
+                </ul>
+            </section>
         </div>
-    </div>
 
-    <script src="terminal.js"></script>
+        <section class="panel projects" id="projects" aria-labelledby="projects-title">
+            <h2 id="projects-title">Projects</h2>
+            <div class="project-grid">
+                <article>
+                    <h3>Kiseki DBaaS</h3>
+                    <p>Create a PostgreSQL, MySQL, or MongoDB database for your project. Run queries, back up your data, and share access with teammates from one dashboard.</p>
+                    <a href="https://kiseki.id.vn">Visit Kiseki DBaaS</a>
+                </article>
+                <article>
+                    <h3>miniDocker</h3>
+                    <p>A Linux container runtime in Go using namespaces, cgroups v2, and veth networking.</p>
+                    <a href="https://github.com/mufies/miniDocker">View miniDocker on GitHub</a>
+                </article>
+                <article>
+                    <h3>YouTube Discord RPC for Linux</h3>
+                    <p>A Linux project for bringing YouTube activity to Discord Rich Presence.</p>
+                    <a href="https://github.com/mufies/yt-discord-rpc-for-linux">View YouTube RPC on GitHub</a>
+                </article>
+            </div>
+        </section>
+    </main>
 </body>
-
 </html>

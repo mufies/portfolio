@@ -136,14 +136,13 @@ document.addEventListener('DOMContentLoaded', function () {
             case 'projects':
                 output = `
                     <div class="project-item">
-                        <p class="project-title">Ride-Hailing Application</p>
-                        <p class="project-desc">╰─➤ Full-stack ride-hailing app with real-time GPS tracking, WebSocket communication, and map integration.</p>
-                        <p class="project-tech">Stack: Angular 18+, Java, Spring Boot, WebSocket, TrackAsia Maps</p>
-                    </div>
-                    <div class="project-item">
-                        <p class="project-title">Kita - Social Music Platform</p>
-                        <p class="project-desc">╰─➤ Music streaming with real-time collaborative listening and chat.</p>
-                        <p class="project-tech">Stack: ASP.NET Core 8, React 19.2, PostgreSQL, SignalR</p>
+                        <p class="project-title">Amiya | Self-hosted Database as a Service</p>
+                        <p class="project-desc">Launch PostgreSQL, MySQL, or MongoDB on demand in isolated Docker networks with per-instance RAM and storage limits.</p>
+                        <p class="project-desc">A Go TCP proxy wakes stopped databases on connection. In VPS benchmarks, query access returned in 1.83 seconds median across five wake-ups, and auto-stop freed 200 MiB across two idle database containers.</p>
+                        <p class="project-desc">Scheduled MinIO backups cover stopped databases. Prometheus and Grafana track service metrics, while live container logs and diagnostics support troubleshooting.</p>
+                        <p class="project-desc">Teams can edit an ERD together and preview SQL migrations before applying schema changes.</p>
+                        <p class="project-tech">Stack: ASP.NET Core, Go, Docker, RabbitMQ, Redis, MinIO, Prometheus, Grafana</p>
+                        <p><a class="social-link" href="https://kiseki.id.vn" target="_blank" rel="noopener noreferrer">Live demo: kiseki.id.vn</a></p>
                     </div>
                 `;
                 break;
